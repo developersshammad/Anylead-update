@@ -1,0 +1,4 @@
+.vercel
+
+# Ignore all .txt files
+*.txt
