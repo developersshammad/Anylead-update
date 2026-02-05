@@ -168,6 +168,16 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         top: targetElement.offsetTop - 80,
         behavior: 'smooth'
       });
+
+      // Accessibility: move focus to scrolled-to section for keyboard users
+      setTimeout(() => {
+        try {
+          targetElement.setAttribute('tabindex', '-1');
+          targetElement.focus({ preventScroll: true });
+        } catch (err) {
+          /* noop */
+        }
+      }, 520);
     }
   });
 });

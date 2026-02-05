@@ -36,6 +36,17 @@
     <!-- Navbar Placeholder -->
     <div id="navbar-placeholder"></div>
 
+    <!-- Compact trust/demo row (homepage-like proof without changing hero) -->
+    <div class="trust-bar compact" aria-hidden="false" style="border-top:0;">
+      <div class="container" style="display:flex;align-items:center;gap:18px;">
+        <div style="color:#0a6a60;font-weight:600;">⭐ <strong>4.9</strong>/5 · Trusted by 500+ teams</div>
+        <div style="margin-left:auto;display:flex;gap:10px;">
+          <a href="#comparison" class="btn btn-ghost">See comparison</a>
+          <a href="#" class="btn" onclick="openBookDemoModal(); return false;">Request a demo</a>
+        </div>
+      </div>
+    </div>
+
     <!-- Hero Section -->
     <section class="hero">
       <div class="container">
@@ -210,15 +221,17 @@
     <!-- CTA Section -->
     <section class="section">
       <div class="container text-center">
-        <h2 class="h2 section-title">Ready to Switch to Better Leads?</h2>
-        <p class="section-text" style="max-width: 700px; margin: 0 auto 2rem;">
-          Join Pakistani businesses who've switched from expensive, low-quality lead services to AnyLead's 
-          verified data and complete CRM solution.
+        <h2 class="h2 section-title">Ready to switch to higher-quality leads?</h2>
+        <p class="section-text" style="max-width: 700px; margin: 0 auto 1rem;">
+          Move from noisy lists to verified, actionable contacts — plus free migration assistance for former Anyleads customers.
         </p>
-        <div class="hero-buttons" style="justify-content: center;">
-          <a href="login.html" class="btn btn-primary">Start Free Trial</a>
-          <a href="mailto:support@anylead.site?subject=Migration from Anyleads" class="btn">Talk to Sales</a>
+        <p class="section-text" style="max-width: 700px; margin: 0 auto 1.5rem; color: #444;">We’ll help you migrate your data and validate your first batch of leads — so you see value on day one.</p>
+        <div class="hero-buttons" style="justify-content: center; gap:14px;">
+          <a href="login.html" class="btn btn-primary">Start free — Sign up</a>
+          <a href="mailto:support@anylead.site?subject=Migration from Anyleads" class="btn">Request migration</a>
+          <a href="#comparison" class="btn btn-ghost">See feature comparison</a>
         </div>
+        <div style="margin-top:18px;color:#04534d;font-weight:600;">✅ Migration assistance · ✅ 95%+ contact accuracy · ✅ PKR pricing</div>
       </div>
     </section>
 
@@ -226,7 +239,9 @@
     <section class="faq bg-light">
       <div class="container-sm">
         <h2 class="h2 section-title text-center">Common Questions About Switching</h2>
-        
+        <div style="text-align:center;margin-top:12px;margin-bottom:12px;">
+          <a href="#" class="btn" onclick="openBookDemoModal(); return false;">Book a 15‑minute migration demo</a>
+        </div>
         <div class="faq-content" style="margin-top: 2rem;">
           <div class="faq-item">
             <button class="faq-question" aria-expanded="false">
