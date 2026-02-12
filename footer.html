@@ -1,117 +1,224 @@
-<footer class="footer bg-black">
-  <!-- Curved wave design -->
-  <div class="footer-wave">
-    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <path d="M0,40 C240,5 360,75 720,40 C1080,5 1200,75 1440,40 L1440,80 L0,80 Z" fill="#000000"></path>
-    </svg>
-  </div>
-  
-  <!-- Overlapping CTA Card -->
-  <div class="footer-cta-card">
-    <div class="footer-cta-content">
-      <h2 class="footer-cta-title">Subscribe to Our Newsletter</h2>
-      <p class="footer-cta-description">Stay updated with the latest features and insights</p>
-      <form class="newsletter-form" id="footer-newsletter-form">
-        <input type="email" class="newsletter-input" placeholder="Enter your email" required>
-        <button type="submit" class="btn btn-primary footer-cta-btn">Subscribe</button>
-      </form>
-    </div>
-    
-  </div>
-  
-  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnyLead Footer</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+    margin:0;
+    background:#111;
+}
+
+/* ================= FOOTER START ================= */
+
+.ultra-footer{
+    position:relative;
+    background:#050505;
+    color:#ccc;
+    padding-top:100px;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Glow Background */
+.ultra-footer::before,
+.ultra-footer::after{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:radial-gradient(circle, rgba(0,194,168,0.25), transparent 70%);
+    filter:blur(120px);
+    z-index:0;
+}
+
+.ultra-footer::before{
+    top:-150px;
+    left:-150px;
+}
+
+.ultra-footer::after{
+    bottom:-150px;
+    right:-150px;
+}
+
+/* Layout */
+.footer-main{
+    position:relative;
+    z-index:2;
+    padding:0 8% 60px;
+    display:grid;
+    grid-template-columns:1.2fr 2fr;
+    gap:60px;
+}
+
+/* Logo */
+.footer-logo img{
+    height:45px;
+    margin-bottom:20px;
+}
+
+/* Brand Text */
+.footer-brand-col p{
+    color:#999;
+    line-height:1.7;
+    margin-bottom:25px;
+    max-width:380px;
+}
+
+/* Social Icons */
+.footer-socials a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:48px;
+    height:48px;
+    margin-right:12px;
+    background:rgba(255,255,255,0.05);
+    border-radius:16px;
+    color:#aaa;
+    font-size:18px;
+    transition:0.3s ease;
+}
+
+.footer-socials a:hover{
+    background:#00c2a8;
+    color:#000;
+    transform:translateY(-6px);
+    box-shadow:0 0 18px rgba(0,194,168,0.6);
+}
+
+/* Links Grid */
+.footer-links-col{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+    gap:30px;
+}
+
+.footer-card{
+    background:rgba(255,255,255,0.03);
+    padding:30px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,0.05);
+    transition:0.3s ease;
+}
+
+.footer-card:hover{
+    border:1px solid #00c2a8;
+    transform:translateY(-8px);
+}
+
+.footer-card h4{
+    color:#fff;
+    margin-bottom:18px;
+    font-size:16px;
+}
+
+.footer-card a{
+    display:block;
+    text-decoration:none;
+    color:#888;
+    margin-bottom:10px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.footer-card a:hover{
+    color:#00c2a8;
+    transform:translateX(6px);
+}
+
+/* Bottom */
+.footer-bottom{
+    border-top:1px solid #111;
+    padding:25px 8%;
+    font-size:13px;
+    color:#666;
+    text-align:center;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .footer-main{
+        grid-template-columns:1fr;
+    }
+}
+
+/* ================= FOOTER END ================= */
+
+</style>
+</head>
+<body>
+
+<footer class="ultra-footer">
+
     <div class="footer-main">
-      <div class="footer-brand">
-        <div class="footer-logo">
-          <img src="images/logo 2.svg" alt="AnyLead Logo" height="35">
+
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+            <div class="footer-logo">
+                <img src="images/logo.svg" alt="AnyLead Logo">
+            </div>
+
+            <p>
+                Powerful CRM & tele-calling solutions helping 
+                businesses scale faster with automation.
+            </p>
+
+            <div class="footer-socials">
+                <a href="https://facebook.com/anylead" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://instagram.com/anylead" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com/anylead" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+                <a href="https://linkedin.com/company/anylead" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://youtube.com/@anylead" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+            </div>
         </div>
-        <p class="footer-tagline">
-          Empowering Pakistani businesses with smart sales management and tele-calling solutions.
-        </p>
-        <div class="footer-social">
-          <a href="https://facebook.com/anylead" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-          <a href="https://twitter.com/anylead" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">
-            <i class="fab fa-twitter"></i>
-          </a>
-          <a href="https://linkedin.com/company/anylead" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://instagram.com/anylead" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
-            <i class="fab fa-instagram"></i>
-          </a>
-          <a href="https://youtube.com/@anylead" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">
-            <i class="fab fa-youtube"></i>
-          </a>
+
+        <!-- Links -->
+        <div class="footer-links-col">
+
+            <div class="footer-card">
+                <h4>Product</h4>
+                <a href="features.html">Features</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="index.html#integrations">Integrations</a>
+                <a href="blogs/">Blog</a>
+            </div>
+
+            <div class="footer-card">
+                <h4>Company</h4>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="industries.html">Industries</a>
+                <a href="comparison-anyleads-alternative.html">Why AnyLead</a>
+            </div>
+
+            <div class="footer-card">
+                <h4>Legal</h4>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms & Conditions</a>
+                <a href="refund-policy.html">Refund Policy</a>
+            </div>
+
         </div>
-        <!-- <a href="https://play.google.com/store" class="app-badge" aria-label="Get it on Google Play" target="_blank" rel="noopener" style="padding-top: 20px;">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" >
-          </a> -->
-      </div>
-      
-      <div class="footer-column">
-        <h4 class="footer-heading">FEATURES</h4>
-        <ul class="footer-links">
-          <li><a href="features.html#call-management">Call Management </a></li>
-          <li><a href="features.html#lead-management">Lead Management </a></li>
-          <li><a href="features.html#crm-dialer">CRM with Dialer</a></li>
-          <li><a href="features.html#mobile-crm">Mobile CRM</a></li>
-          <li><a href="features.html#whatsapp-crm">WhatsApp CRM</a></li>
-          <li><a href="features.html#facebook-crm">Facebook CRM</a></li>
-          
-         
-        </ul>
-      </div>
-      
-      <div class="footer-column">
-        <h4 class="footer-heading">INDUSTRIES</h4>
-        <ul class="footer-links">
-          <li><a href="industries.html#call-center">Call Center CRM</a></li>
-          <li><a href="industries.html#healthcare">Healthcare CRM </a></li>
-          <li><a href="industries.html#travel">Travel CRM Software</a></li>
-          <li><a href="industries.html#real-estate">Real Estate CRM Software</a></li>
-          <li><a href="industries.html#education">CRM For Education</a></li>
-          <li><a href="industries.html#loan-dsa">Loan DSA CRM Software</a></li>
-          
-        </ul>
-      </div>
-      
-      <div class="footer-column footer-contact">
-        <h4 class="footer-heading">Contact Us</h4>
-        <ul class="contact-list">
-          <li>
-            <i class="fas fa-envelope"></i>
-            <a href="mailto:support@anylead.site">support@anylead.site</a>
-          </li>
-          <li>
-            <i class="fas fa-phone"></i>
-            <a href="tel:+923228548482">+(92) 322 8548482</a>
-          </li>
-          <li>
-            <i class="fas fa-map-marker-alt"></i>
-            <span>Kubilay & Co Accountants Ltd, 207 Crescent Road, Barnet, England, EN4 8SB</span>
-          </li>
-          <li>
-            <i class="fas fa-map-marker-alt"></i>
-            <span>Office # 8, ZamZama Plaza,<br>Pakistan Town 2, Islamabad</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-    
-    <div class="footer-bottom">
-      <div class="footer-copyright">
-        <p>Copyright © 2025 AnyLead. All rights reserved.</p>
-      </div>
-      <div class="footer-bottom-links">
-        <a href="privacy.html">Privacy</a>
-        <span class="separator">|</span>
-        <a href="terms.html">Terms</a>
-        <span class="separator">|</span>
-        <a href="refund-policy.html">Refund Policy</a>
-      </div>
+
     </div>
 
-  </div>
+    <div class="footer-bottom">
+        © 2026 AnyLead. All rights reserved. | Trusted by 500+ Businesses in Pakistan
+    </div>
+
 </footer>
+
+</body>
+</html>
+
